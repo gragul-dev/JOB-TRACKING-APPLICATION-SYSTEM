@@ -1,43 +1,23 @@
-# 🚀 Job Tracking Application System
+# JobTrack · Job Application Dashboard
 
-<div align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" alt="Vite" />
-</div>
+> Organize applications from the first submission through interviews and offers.
 
-<br />
+| View | Use it to |
+| --- | --- |
+| Applications | Browse, filter, add, and edit applications. |
+| Kanban | See applications grouped by pipeline stage. |
+| Interviews | Review interview activity. |
+| Analytics | See metrics and application trends. |
 
-A comprehensive, frontend-driven Job Tracking Application designed to help you organize, visualize, and manage your job hunt. Built with React and TypeScript, it provides intuitive dashboards, Kanban boards, and analytics to keep your career goals on track.
+## Run locally
 
-## ✨ Features
+Built with React, TypeScript, and Vite. Application data is stored in the current browser using `localStorage`.
 
-- **📋 Kanban Board View:** Drag and drop your job applications seamlessly across different stages (e.g., Applied, Interviewing, Offer).
-- **📊 Analytics & Metrics:** Gain visual insights into your application success rates and overall progress with a dedicated metrics dashboard.
-- **📅 Interview Tracking:** Keep tabs on upcoming interviews, schedules, and past performance.
-- **📑 Applications Table:** A detailed tabular view to sort, filter, and manage all your job prospects.
-- **🕒 Activity Sidebar:** Track recent changes and updates to your job hunt journey in real-time.
-- **⚡ Blazing Fast:** Powered by Vite for rapid development and an optimized user experience.
-
-## 🛠️ Tech Stack
-
-- **Frontend Framework:** React 18+
-- **Language:** TypeScript
-- **Build Tool:** Vite
-- **Styling:** CSS / UI Components
-
-## 🚀 Getting Started
-
-Follow these steps to run the project locally on your machine.
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) installed on your machine.
-- npm, yarn, or pnpm package manager.
-
-### Installation
-
-**1. Clone the repository**
 ```bash
-git clone [https://github.com/gragul-dev/JOB-TRACKING-APPLICATION-SYSTEM.git](https://github.com/gragul-dev/JOB-TRACKING-APPLICATION-SYSTEM.git)
-cd JOB-TRACKING-APPLICATION-SYSTEM
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite. Run `npm run build` to produce a production bundle.
+
+Start with [App.tsx](src/App.tsx) for dashboard state and [mockData.ts](src/mockData.ts) for the demo records.
